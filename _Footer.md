@@ -1,1 +1,1 @@
-**@yuyuanqiu版权所有**
+<b style="display: block; top: 50%; left: 50%; transform: translate(-50%, -50%);">@yuyuanqiu版权所有</b>
